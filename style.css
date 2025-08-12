@@ -1,0 +1,54 @@
+    body {
+        font-family: Arial, sans-serif;
+        background: #1a1a2e;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        flex-direction: column;
+        color: white;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+
+    .board {
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        gap: 10px;
+    }
+
+    .cell {
+        width: 100px;
+        height: 100px;
+        background: #16213e;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2em;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .cell.taken {
+        pointer-events: none;
+    }
+
+    .winner {
+        margin-top: 20px;
+        font-size: 1.5em;
+        font-weight: bold;
+        color: #00ffab;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 1em;
+        background: #00ffab;
+        color: #1a1a2e;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
